@@ -2,10 +2,10 @@ use aoc_runner_derive::aoc;
 
 #[aoc(day9, part1)]
 fn solve_part1(_input: &str) -> usize {
-    0;
+    0
 }
 
 #[aoc(day9, part2)]
 fn solve_part2(_input: &str) -> usize {
-    0;
+    0
 }
